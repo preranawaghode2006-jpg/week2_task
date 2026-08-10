@@ -1,0 +1,125 @@
+:root {
+  --navy: #16232f;
+  --gold: #c99a3e;
+  --teal: #12796b;
+  --cream: #f5f1e8;
+  --ink: #1c2b36;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: 'IBM Plex Sans', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+main {
+  display: grid;
+  gap: 24px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.card {
+  background: #1d2e3c;
+  border: 1px solid #2b3f4e;
+  border-radius: 14px;
+  padding: 32px;
+  text-align: center;
+}
+
+.card h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin: 0 0 16px;
+}
+
+.clock {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: clamp(2.4rem, 9vw, 3.6rem);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+.date { margin: 8px 0 0; color: #9fb0bb; }
+
+.sub { color: #9fb0bb; margin: 0 0 20px; font-size: 0.9rem; }
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.unit {
+  background: var(--navy);
+  border-radius: 10px;
+  padding: 14px 18px;
+  min-width: 76px;
+}
+
+.unit span {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.unit label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9fb0bb;
+}
+
+.done {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.3rem;
+  color: var(--gold);
+}
+
+.custom-date {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #2b3f4e;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.custom-date label { font-size: 0.85rem; color: #9fb0bb; }
+
+.custom-date input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #3a4f5e;
+  background: var(--navy);
+  color: var(--cream);
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.custom-date button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.custom-date button:hover { background: #0e5f54; }

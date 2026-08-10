@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q2 — Flexbox Centering</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    .box {
+      height: 100vh;
+      display: flex;
+      align-items: center;      /* vertical centering */
+      justify-content: center;  /* horizontal centering */
+      background: #16232f;
+    }
+    .card {
+      background: #f5f1e8;
+      color: #1c2b36;
+      padding: 32px 48px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .card h1 { margin: 0 0 8px; }
+    .card p { margin: 0; color: #555; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="card">
+      <h1>Centered with Flexbox</h1>
+      <p>align-items + justify-content = perfectly centered, both ways.</p>
+    </div>
+  </div>
+</body>
+</html>

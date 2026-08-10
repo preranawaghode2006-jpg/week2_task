@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Clock &amp; Countdown Timer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main>
+    <section class="card">
+      <h1>Current Time</h1>
+      <p class="clock" id="clock">00:00:00</p>
+      <p class="date" id="date"></p>
+    </section>
+
+    <section class="card">
+      <h1>Countdown to New Year</h1>
+      <p class="sub">Target: <span id="targetLabel"></span></p>
+      <div class="countdown" id="countdown">
+        <div class="unit"><span id="days">00</span><label>Days</label></div>
+        <div class="unit"><span id="hours">00</span><label>Hours</label></div>
+        <div class="unit"><span id="minutes">00</span><label>Minutes</label></div>
+        <div class="unit"><span id="seconds">00</span><label>Seconds</label></div>
+      </div>
+      <p class="done" id="doneMsg" hidden>🎉 It's here!</p>
+
+      <form class="custom-date" id="customDateForm">
+        <label for="customDate">Or pick your own date/time:</label>
+        <input type="datetime-local" id="customDate" name="customDate" />
+        <button type="submit">Set countdown</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
